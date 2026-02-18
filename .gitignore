@@ -1,0 +1,7 @@
+# Ignore __pycache__ folder
+*.vscode
+*__pycache__
+*.env
+*build
+*dist
+*.spec
